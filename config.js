@@ -11,7 +11,7 @@ const CONFIG = {
   // ── Identity ───────────────────────────────────────────────
   name:     "Mohamed Aziz Fadhel",
   handle:   "fadh",           // shown in the top-left tag
-  role:     "Security Operations · Blue Team · SIEM",
+  role:     "SOC Analyst · Detection Engineering · AI Security Tools",
 
   // ── Bio ────────────────────────────────────────────────────
   bio: `Security Operations professional with hands-on experience in SIEM
